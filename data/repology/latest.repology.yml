@@ -10,3 +10,15 @@
     - orhun@aur
   licenses:
     - MIT
+- repo: vaur
+  srcname: logss
+  binname: logss
+  visiblename: logss
+  version: 0.0.3
+  origversion: 0.0.3-1
+  status: unique
+  summary: A simple cli for logs splitting
+  maintainers:
+    - orhun@aur
+  licenses:
+    - MIT
